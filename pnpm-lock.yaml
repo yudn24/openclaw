@@ -20,6 +20,11 @@ overrides:
 
 packageExtensionsChecksum: sha256-n+P/SQo4Pf+dHYpYn1Y6wL4cJEVoVzZ835N0OEp4TM8=
 
+patchedDependencies:
+  '@mariozechner/pi-agent-core@0.57.1':
+    hash: db327686b061ac675946b6fe888a65cbec822e829af916aa79acf2d8cf8ba1a6
+    path: patches/@mariozechner__pi-agent-core@0.57.1.patch
+
 importers:
 
   .:
@@ -59,7 +64,7 @@ importers:
         version: 1.2.0-beta.3
       '@mariozechner/pi-agent-core':
         specifier: 0.57.1
-        version: 0.57.1(ws@8.19.0)(zod@4.3.6)
+        version: 0.57.1(patch_hash=db327686b061ac675946b6fe888a65cbec822e829af916aa79acf2d8cf8ba1a6)(ws@8.19.0)(zod@4.3.6)
       '@mariozechner/pi-ai':
         specifier: 0.57.1
         version: 0.57.1(ws@8.19.0)(zod@4.3.6)
@@ -370,7 +375,7 @@ importers:
     dependencies:
       '@mariozechner/pi-agent-core':
         specifier: 0.57.1
-        version: 0.57.1(ws@8.19.0)(zod@4.3.6)
+        version: 0.57.1(patch_hash=db327686b061ac675946b6fe888a65cbec822e829af916aa79acf2d8cf8ba1a6)(ws@8.19.0)(zod@4.3.6)
       '@matrix-org/matrix-sdk-crypto-nodejs':
         specifier: ^0.4.0
         version: 0.4.0
@@ -8513,7 +8518,7 @@ snapshots:
       - ws
       - zod
 
-  '@mariozechner/pi-agent-core@0.57.1(ws@8.19.0)(zod@4.3.6)':
+  '@mariozechner/pi-agent-core@0.57.1(patch_hash=db327686b061ac675946b6fe888a65cbec822e829af916aa79acf2d8cf8ba1a6)(ws@8.19.0)(zod@4.3.6)':
     dependencies:
       '@mariozechner/pi-ai': 0.57.1(ws@8.19.0)(zod@4.3.6)
     transitivePeerDependencies:
@@ -8607,7 +8612,7 @@ snapshots:
   '@mariozechner/pi-coding-agent@0.57.1(ws@8.19.0)(zod@4.3.6)':
     dependencies:
       '@mariozechner/jiti': 2.6.5
-      '@mariozechner/pi-agent-core': 0.57.1(ws@8.19.0)(zod@4.3.6)
+      '@mariozechner/pi-agent-core': 0.57.1(patch_hash=db327686b061ac675946b6fe888a65cbec822e829af916aa79acf2d8cf8ba1a6)(ws@8.19.0)(zod@4.3.6)
       '@mariozechner/pi-ai': 0.57.1(ws@8.19.0)(zod@4.3.6)
       '@mariozechner/pi-tui': 0.57.1
       '@silvia-odwyer/photon-node': 0.3.4

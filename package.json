@@ -420,7 +420,7 @@
   "pnpm": {
     "minimumReleaseAge": 2880,
     "patchedDependencies": {
-      "@mariozechner/pi-agent-core@0.55.3": "patches/@mariozechner__pi-agent-core@0.55.3.patch"
+      "@mariozechner/pi-agent-core@0.57.1": "patches/@mariozechner__pi-agent-core@0.57.1.patch"
     },
     "overrides": {
       "hono": "4.12.5",
